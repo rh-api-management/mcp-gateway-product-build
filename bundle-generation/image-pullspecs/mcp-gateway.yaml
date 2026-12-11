@@ -1,2 +1,2 @@
 # Updated automatically by Konflux
-image: quay.io/redhat-user-workloads/api-management-tenant/nightly-mcp-gateway@sha256:3052b72a5d9947cf39c853adeacfedfc17c2a3f68097e42e322d7860110ab310
+image: quay.io/redhat-user-workloads/api-management-tenant/nightly-mcp-gateway@sha256:d597310079f9f738109076918c9361f438ee19e989c9cc94b33e4dd852f53d40

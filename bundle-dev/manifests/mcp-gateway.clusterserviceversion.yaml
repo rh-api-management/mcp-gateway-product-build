@@ -215,7 +215,7 @@ spec:
                       - --log-level=0
                     env:
                       - name: RELATED_IMAGE_ROUTER_BROKER
-                        value: quay.io/redhat-user-workloads/api-management-tenant/nightly-mcp-gateway@sha256:3052b72a5d9947cf39c853adeacfedfc17c2a3f68097e42e322d7860110ab310
+                        value: quay.io/redhat-user-workloads/api-management-tenant/nightly-mcp-gateway@sha256:d597310079f9f738109076918c9361f438ee19e989c9cc94b33e4dd852f53d40
                     image: quay.io/redhat-user-workloads/api-management-tenant/nightly-mcp-gateway-operator@sha256:79af871c9092cdfeb4e277cc5788f008e935c0835ccb68e5dd92fed5ca707495
                     imagePullPolicy: IfNotPresent
                     livenessProbe:
@@ -276,7 +276,7 @@ spec:
     name: Kuadrant
     url: https://kuadrant.io
   relatedImages:
-    - image: quay.io/redhat-user-workloads/api-management-tenant/nightly-mcp-gateway@sha256:3052b72a5d9947cf39c853adeacfedfc17c2a3f68097e42e322d7860110ab310
+    - image: quay.io/redhat-user-workloads/api-management-tenant/nightly-mcp-gateway@sha256:d597310079f9f738109076918c9361f438ee19e989c9cc94b33e4dd852f53d40
       name: router-broker
     - image: quay.io/redhat-user-workloads/api-management-tenant/nightly-mcp-gateway-operator@sha256:79af871c9092cdfeb4e277cc5788f008e935c0835ccb68e5dd92fed5ca707495
       name: controller
