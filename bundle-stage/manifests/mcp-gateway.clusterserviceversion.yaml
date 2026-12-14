@@ -215,7 +215,7 @@ spec:
                       - --log-level=0
                     env:
                       - name: RELATED_IMAGE_ROUTER_BROKER
-                        value: registry.stage.redhat.io/rhcl-tech-preview/mcp-gateway-rhel9@sha256:5e26f7b14b704178d165376772bb9bc045eacdc09101556577cf56e049897997
+                        value: registry.stage.redhat.io/rhcl-tech-preview/mcp-gateway-rhel9@sha256:60a2b2362e303b481a36d1eef8e873c0948a4419d9402337c31d5690f1045829
                     image: registry.stage.redhat.io/rhcl-tech-preview/mcp-gateway-rhel9-operator@sha256:08df4a269894c452b52400a68aeeef97e197d60a51b45cb3f4efd27af1173668
                     imagePullPolicy: IfNotPresent
                     livenessProbe:
@@ -276,7 +276,7 @@ spec:
     name: Kuadrant
     url: https://kuadrant.io
   relatedImages:
-    - image: registry.stage.redhat.io/rhcl-tech-preview/mcp-gateway-rhel9@sha256:5e26f7b14b704178d165376772bb9bc045eacdc09101556577cf56e049897997
+    - image: registry.stage.redhat.io/rhcl-tech-preview/mcp-gateway-rhel9@sha256:60a2b2362e303b481a36d1eef8e873c0948a4419d9402337c31d5690f1045829
       name: router-broker
     - image: registry.stage.redhat.io/rhcl-tech-preview/mcp-gateway-rhel9-operator@sha256:08df4a269894c452b52400a68aeeef97e197d60a51b45cb3f4efd27af1173668
       name: controller
