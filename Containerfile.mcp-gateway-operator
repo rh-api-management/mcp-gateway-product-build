@@ -32,7 +32,7 @@ RUN CGO_ENABLED=1 GOEXPERIMENT=strictfipsruntime GOOS=linux go build \
     cmd/main.go
 
 
-FROM registry.redhat.io/ubi9/ubi-minimal@sha256:ef035740c07083958046691de352cf88de710866187d28116e9616afb55e8215
+FROM registry.redhat.io/ubi9/ubi-minimal@sha256:66d1fdeeb28ccb47a769750494fddba2b23ddbca7dc3958f67ede3ff1d501b3d
 
 LABEL version="0.7.1" \
       com.redhat.component="mcp-gateway-operator" \
